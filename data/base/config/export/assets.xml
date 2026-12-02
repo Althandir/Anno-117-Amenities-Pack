@@ -12,55 +12,55 @@
 ###
 -->
 <ModOps>
-<!-- Common Specialists -->
-<Group>
+  <!-- Common Specialists -->
+  <Group>
     <Include File="items-common/AE-Latrines-C.xml" />
     <Include File="items-common/AE-Watchtower-C.xml" />
     <Include File="items-common/AE-Wells-C.xml" />
-</Group>
+  </Group>
 
-<!-- Rare Specialists -->
-<Group>
+  <!-- Rare Specialists -->
+  <Group>
     <Include File="items-rare/AE-Latrines-R.xml" />
     <Include File="items-rare/AE-Watchtower-R.xml" />
     <Include File="items-rare/AE-Wells-R.xml" />
-</Group>
+  </Group>
 
-<!-- Epic Specialists -->
-<Group>
+  <!-- Epic Specialists -->
+  <Group>
 
-</Group>
+  </Group>
 
-<!-- Legendary Specialists -->
-<Group>
+  <!-- Legendary Specialists -->
+  <Group>
     <Include File="items-legendary/AE-Latrines-Health-L.xml" />
     <Include File="items-legendary/AE-Latrines-Know-L.xml" />
     <Include File="items-legendary/AE-Watchtower-Happy-L.xml" />
     <Include File="items-legendary/AE-Watchtower-Money-L.xml" />
     <Include File="items-legendary/AE-Wells-Belief-L.xml" />
     <Include File="items-legendary/AE-Wells-FireSafety-L.xml" />
-</Group>
+  </Group>
 
-<!-- Add to Pools -->
-<Include File="pools/AssetList/AssetListPool.xml" />
-<Include File="pools/RewardPool/AllItemsSpecialists.xml" />
-<Include File="pools/RewardPool/Culture-C.xml" />
-<Include File="pools/RewardPool/Culture-L.xml" />
-<Include File="pools/RewardPool/Finance-L.xml" />
-<Include File="pools/RewardPool/Finance-R.xml" />
-<Include File="pools/RewardPool/Military-C.xml" />
-<Include File="pools/RewardPool/Military-L.xml" />
-<Include File="pools/RewardPool/Nature-C.xml" />
-<Include File="pools/RewardPool/Nature-L.xml" />
-<Include File="pools/RewardPool/Religion-L.xml" />
-<Include File="pools/RewardPool/Religion-R.xml" />
-<Include File="pools/RewardPool/Research-L.xml" />
-<Include File="pools/RewardPool/Research-R.xml" />
+  <!-- Add to Pools -->
+  <Include File="pools/AssetList/AssetListPool.xml" />
+  <Include File="pools/RewardPool/AllItemsSpecialists.xml" />
+  <Include File="pools/RewardPool/Culture-C.xml" />
+  <Include File="pools/RewardPool/Culture-L.xml" />
+  <Include File="pools/RewardPool/Finance-L.xml" />
+  <Include File="pools/RewardPool/Finance-R.xml" />
+  <Include File="pools/RewardPool/Military-C.xml" />
+  <Include File="pools/RewardPool/Military-L.xml" />
+  <Include File="pools/RewardPool/Nature-C.xml" />
+  <Include File="pools/RewardPool/Nature-L.xml" />
+  <Include File="pools/RewardPool/Religion-L.xml" />
+  <Include File="pools/RewardPool/Religion-R.xml" />
+  <Include File="pools/RewardPool/Research-L.xml" />
+  <Include File="pools/RewardPool/Research-R.xml" />
 
-<!-- Add to Traderpools --> 
-<Include File="pools/Traders/pools-albion.xml" />
-<Include File="pools/Traders/pools-latium.xml" />
-<Include File="pools/Traders/pools-dlc3.xml" />
+  <!-- Add to Traderpools -->
+  <Include File="pools/Traders/pools-albion.xml" />
+  <Include File="pools/Traders/pools-latium.xml" />
+  <Include File="pools/Traders/pools-dlc3.xml" />
 
 
 </ModOps>

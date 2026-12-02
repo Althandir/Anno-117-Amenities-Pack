@@ -1,49 +1,49 @@
 <ModOps>
 
-<!-- Add to AssetList -->
-<Group>
+  <!-- Add to AssetList -->
+  <Group>
     <ModOp Type="add" GUID="113059" Path="/Values/AssetPool/AssetList">
 
-        <Item>
-            <Asset>1600000040</Asset>
-        </Item>    
-        <Item>
-            <Asset>1600000052</Asset>
-        </Item>
-        <Item>
-            <Asset>1600000503</Asset>
-        </Item>
+      <Item>
+        <Asset>1600000040</Asset>
+      </Item>
+      <Item>
+        <Asset>1600000052</Asset>
+      </Item>
+      <Item>
+        <Asset>1600000503</Asset>
+      </Item>
 
-        <Item>
-            <Asset>1600000507</Asset>
-        </Item>    
-        <Item>
-            <Asset>1600000511</Asset>
-        </Item>
-        <Item>
-            <Asset>1600000515</Asset>
-        </Item>
+      <Item>
+        <Asset>1600000507</Asset>
+      </Item>
+      <Item>
+        <Asset>1600000511</Asset>
+      </Item>
+      <Item>
+        <Asset>1600000515</Asset>
+      </Item>
 
-        <Item>
-            <Asset>1600000519</Asset>
-        </Item>
-        <Item>
-            <Asset>1600000526</Asset>
-        </Item>
-        <Item>
-            <Asset>1600000533</Asset>
-        </Item>
-        <Item>
-            <Asset>1600000540</Asset>
-        </Item>
-        <Item>
-            <Asset>1600000547</Asset>
-        </Item>
-        <Item>
-            <Asset>1600000554</Asset>
-        </Item>
-        
+      <Item>
+        <Asset>1600000519</Asset>
+      </Item>
+      <Item>
+        <Asset>1600000526</Asset>
+      </Item>
+      <Item>
+        <Asset>1600000533</Asset>
+      </Item>
+      <Item>
+        <Asset>1600000540</Asset>
+      </Item>
+      <Item>
+        <Asset>1600000547</Asset>
+      </Item>
+      <Item>
+        <Asset>1600000554</Asset>
+      </Item>
+
     </ModOp>
-</Group>
+  </Group>
 
 </ModOps>

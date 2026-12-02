@@ -1,5 +1,5 @@
 <ModOps>
-<!-- Item Definition GUID:1600000511 - 1600000514 | LineID:1600000511 - 1600000512 -->
+  <!-- Item Definition GUID:1600000511 - 1600000514 | LineID:1600000511 - 1600000512 -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
@@ -12,7 +12,7 @@
             <InfoDescription>1600000512</InfoDescription>
           </Standard>
           <Effect>
-            <EffectScope>Radius</EffectScope>  
+            <EffectScope>Radius</EffectScope>
             <SourceCategory>Item</SourceCategory>
             <Buffs>
               <Item>
@@ -28,9 +28,9 @@
           </Effect>
           <Item>
             <Niche>Finance</Niche>
-            <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice> 
+            <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice>
             <BarkPool>80244</BarkPool> <!-- <GUID>80244</GUID> -->
-            <Rarity>Rare</Rarity> 
+            <Rarity>Rare</Rarity>
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
@@ -47,116 +47,116 @@
   <Group>
     <!-- BuildingEffect Definition -->
     <ModOp Type="addNextSibling" GUID="80193">
-        <Asset>
-            <Template>BuildingBuff</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000512</GUID>
-                    <Name>Specialist AE-Watchtower-R BuildingBuff</Name>
-                    <IconFilename>data/base/graphics/icons/Amenities-Pack/AE-Watchtower-R.png</IconFilename>
-                </Standard>
-                <Text>
-                    <OasisId>1600000511</OasisId>
-                </Text>
-                <HealthUpgrade/>
-                <BuildingUpgrade>
-                    <AdditionalFunctionalEffect>1600000513</AdditionalFunctionalEffect>
-                </BuildingUpgrade>
-                <DistributionUpgrade/>
-                <Buff>
-                    <SourceCategory>Item</SourceCategory>
-                </Buff>
-                <ResidenceUpgrade/>
-                <AqueductUpgrade/>
-                <FactoryUpgrade/>
-                <ModuleOwnerUpgrade/>
-                <MaintenanceUpgrade/>
-                <CityInstitutionUpgrade/>
-                <IncidentInfectableUpgrade/>
-                <RecruitmentUpgrade/>
-                <WarehouseUpgrade/>
-                <IrrigationUpgrade/>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000512</GUID>
+            <Name>Specialist AE-Watchtower-R BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Amenities-Pack/AE-Watchtower-R.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000511</OasisId>
+          </Text>
+          <HealthUpgrade/>
+          <BuildingUpgrade>
+            <AdditionalFunctionalEffect>1600000513</AdditionalFunctionalEffect>
+          </BuildingUpgrade>
+          <DistributionUpgrade/>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <ResidenceUpgrade/>
+          <AqueductUpgrade/>
+          <FactoryUpgrade/>
+          <ModuleOwnerUpgrade/>
+          <MaintenanceUpgrade/>
+          <CityInstitutionUpgrade/>
+          <IncidentInfectableUpgrade/>
+          <RecruitmentUpgrade/>
+          <WarehouseUpgrade/>
+          <IrrigationUpgrade/>
+        </Values>
+      </Asset>
     </ModOp>
-    
+
     <ModOp Type="addNextSibling" GUID="135498">
-        <Asset>
-            <Template>Effect</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000513</GUID>
-                    <Name>Specialist AE-Watchtower-R FunctionalEffect</Name>
-                    <IconFilename>data/base/graphics/icons/Amenities-Pack/AE-Watchtower-R.png</IconFilename>
-                </Standard>
-                <Effect>
-                    <EffectScope>StreetDistance</EffectScope>
-                    <SourceCategory>Adjacency</SourceCategory>
-                    <Buffs>
-                        <Item>
-                            <GUID>1600000514</GUID>
-                        </Item>
-                    </Buffs>
-                    <Targets>
-                        <Item>
-                            <GUID>43097</GUID>
-                        </Item>
-                    </Targets>
-                    <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
-                    <HideInGovernorsBar>1</HideInGovernorsBar>
-                </Effect>
-                <Text>
-                    <OasisId>1600000511</OasisId>
-                </Text>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>Effect</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000513</GUID>
+            <Name>Specialist AE-Watchtower-R FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Amenities-Pack/AE-Watchtower-R.png</IconFilename>
+          </Standard>
+          <Effect>
+            <EffectScope>StreetDistance</EffectScope>
+            <SourceCategory>Adjacency</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600000514</GUID>
+              </Item>
+            </Buffs>
+            <Targets>
+              <Item>
+                <GUID>43097</GUID>
+              </Item>
+            </Targets>
+            <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Text>
+            <OasisId>1600000511</OasisId>
+          </Text>
+        </Values>
+      </Asset>
     </ModOp>
 
     <ModOp Type="addNextSibling" GUID="80193">
-        <Asset>
-            <Template>BuildingBuff</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000514</GUID>
-                    <Name>Specialist AE-Watchtower-R FunctionalEffect BuildingBuff</Name>
-                    <IconFilename>data/base/graphics/icons/Amenities-Pack/AE-Watchtower-R.png</IconFilename>
-                </Standard>
-                <Text>
-                    <OasisId>1600000511</OasisId>
-                </Text>
-                <HealthUpgrade/>
-                <BuildingUpgrade>
-                    <AdditionalAttributes>
-                        <Happiness>
-                            <AmountOrPercent>
-                                <Value>-0.5</Value>
-                                <Percental>0</Percental>
-                            </AmountOrPercent>
-                        </Happiness>
-                        <Money>
-                            <AmountOrPercent>
-                                <Value>1.5</Value>
-                                <Percental>0</Percental>
-                            </AmountOrPercent>
-                        </Money>
-                    </AdditionalAttributes>
-                </BuildingUpgrade>
-                <DistributionUpgrade/>
-                <Buff>
-                    <SourceCategory>Adjacency</SourceCategory>
-                </Buff>
-                <ResidenceUpgrade/>
-                <FactoryUpgrade/>
-                <ModuleOwnerUpgrade/>
-                <MaintenanceUpgrade/>
-                <CityInstitutionUpgrade/>
-                <IncidentInfectableUpgrade/>
-                <RecruitmentUpgrade/>
-                <AqueductUpgrade/>
-                <WarehouseUpgrade/>
-                <IrrigationUpgrade/>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000514</GUID>
+            <Name>Specialist AE-Watchtower-R FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Amenities-Pack/AE-Watchtower-R.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000511</OasisId>
+          </Text>
+          <HealthUpgrade/>
+          <BuildingUpgrade>
+            <AdditionalAttributes>
+              <Happiness>
+                <AmountOrPercent>
+                  <Value>-0.5</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Happiness>
+              <Money>
+                <AmountOrPercent>
+                  <Value>1.5</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Money>
+            </AdditionalAttributes>
+          </BuildingUpgrade>
+          <DistributionUpgrade/>
+          <Buff>
+            <SourceCategory>Adjacency</SourceCategory>
+          </Buff>
+          <ResidenceUpgrade/>
+          <FactoryUpgrade/>
+          <ModuleOwnerUpgrade/>
+          <MaintenanceUpgrade/>
+          <CityInstitutionUpgrade/>
+          <IncidentInfectableUpgrade/>
+          <RecruitmentUpgrade/>
+          <AqueductUpgrade/>
+          <WarehouseUpgrade/>
+          <IrrigationUpgrade/>
+        </Values>
+      </Asset>
     </ModOp>
   </Group>
 

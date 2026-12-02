@@ -1,5 +1,5 @@
 <ModOps>
-<!-- Item Definition GUID:1600000507 - 1600000510 | LineID:1600000507 - 1600000508 -->
+  <!-- Item Definition GUID:1600000507 - 1600000510 | LineID:1600000507 - 1600000508 -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
@@ -12,7 +12,7 @@
             <InfoDescription>1600000508</InfoDescription>
           </Standard>
           <Effect>
-            <EffectScope>Radius</EffectScope>  
+            <EffectScope>Radius</EffectScope>
             <SourceCategory>Item</SourceCategory>
             <Buffs>
               <Item>
@@ -28,9 +28,9 @@
           </Effect>
           <Item>
             <Niche>Research</Niche>
-            <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice> 
+            <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice>
             <BarkPool>83328</BarkPool> <!-- <GUID>83328</GUID> -->
-            <Rarity>Rare</Rarity> 
+            <Rarity>Rare</Rarity>
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
@@ -47,116 +47,116 @@
   <Group>
     <!-- BuildingEffect Definition -->
     <ModOp Type="addNextSibling" GUID="80193">
-        <Asset>
-            <Template>BuildingBuff</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000508</GUID>
-                    <Name>Specialist AE-Latrines-R BuildingBuff</Name>
-                    <IconFilename>data/base/graphics/icons/Amenities-Pack/AE-Latrines-R.png</IconFilename>
-                </Standard>
-                <Text>
-                    <OasisId>1600000507</OasisId>
-                </Text>
-                <HealthUpgrade/>
-                <BuildingUpgrade>
-                    <AdditionalFunctionalEffect>1600000509</AdditionalFunctionalEffect>
-                </BuildingUpgrade>
-                <DistributionUpgrade/>
-                <Buff>
-                    <SourceCategory>Item</SourceCategory>
-                </Buff>
-                <ResidenceUpgrade/>
-                <AqueductUpgrade/>
-                <FactoryUpgrade/>
-                <ModuleOwnerUpgrade/>
-                <MaintenanceUpgrade/>
-                <CityInstitutionUpgrade/>
-                <IncidentInfectableUpgrade/>
-                <RecruitmentUpgrade/>
-                <WarehouseUpgrade/>
-                <IrrigationUpgrade/>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000508</GUID>
+            <Name>Specialist AE-Latrines-R BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Amenities-Pack/AE-Latrines-R.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000507</OasisId>
+          </Text>
+          <HealthUpgrade/>
+          <BuildingUpgrade>
+            <AdditionalFunctionalEffect>1600000509</AdditionalFunctionalEffect>
+          </BuildingUpgrade>
+          <DistributionUpgrade/>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <ResidenceUpgrade/>
+          <AqueductUpgrade/>
+          <FactoryUpgrade/>
+          <ModuleOwnerUpgrade/>
+          <MaintenanceUpgrade/>
+          <CityInstitutionUpgrade/>
+          <IncidentInfectableUpgrade/>
+          <RecruitmentUpgrade/>
+          <WarehouseUpgrade/>
+          <IrrigationUpgrade/>
+        </Values>
+      </Asset>
     </ModOp>
-    
+
     <ModOp Type="addNextSibling" GUID="135498">
-        <Asset>
-            <Template>Effect</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000509</GUID>
-                    <Name>Specialist AE-Latrines-R FunctionalEffect</Name>
-                    <IconFilename>data/base/graphics/icons/Amenities-Pack/AE-Latrines-R.png</IconFilename>
-                </Standard>
-                <Effect>
-                    <EffectScope>StreetDistance</EffectScope>
-                    <SourceCategory>Adjacency</SourceCategory>
-                    <Buffs>
-                        <Item>
-                            <GUID>1600000510</GUID>
-                        </Item>
-                    </Buffs>
-                    <Targets>
-                        <Item>
-                            <GUID>43097</GUID>
-                        </Item>
-                    </Targets>
-                    <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
-                    <HideInGovernorsBar>1</HideInGovernorsBar>
-                </Effect>
-                <Text>
-                    <OasisId>1600000507</OasisId>
-                </Text>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>Effect</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000509</GUID>
+            <Name>Specialist AE-Latrines-R FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/Amenities-Pack/AE-Latrines-R.png</IconFilename>
+          </Standard>
+          <Effect>
+            <EffectScope>StreetDistance</EffectScope>
+            <SourceCategory>Adjacency</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600000510</GUID>
+              </Item>
+            </Buffs>
+            <Targets>
+              <Item>
+                <GUID>43097</GUID>
+              </Item>
+            </Targets>
+            <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Text>
+            <OasisId>1600000507</OasisId>
+          </Text>
+        </Values>
+      </Asset>
     </ModOp>
 
     <ModOp Type="addNextSibling" GUID="80193">
-        <Asset>
-            <Template>BuildingBuff</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000510</GUID>
-                    <Name>Specialist AE-Latrines-R FunctionalEffect BuildingBuff</Name>
-                    <IconFilename>data/base/graphics/icons/Amenities-Pack/AE-Latrines-R.png</IconFilename>
-                </Standard>
-                <Text>
-                    <OasisId>1600000507</OasisId>
-                </Text>
-                <HealthUpgrade/>
-                <BuildingUpgrade>
-                    <AdditionalAttributes>
-                        <Health>
-                            <AmountOrPercent>
-                                <Value>-0.5</Value>
-                                <Percental>0</Percental>
-                            </AmountOrPercent>
-                        </Health>
-                        <Knowledge>
-                            <AmountOrPercent>
-                                <Value>1.5</Value>
-                                <Percental>0</Percental>
-                            </AmountOrPercent>
-                        </Knowledge>
-                    </AdditionalAttributes>
-                </BuildingUpgrade>
-                <DistributionUpgrade/>
-                <Buff>
-                    <SourceCategory>Adjacency</SourceCategory>
-                </Buff>
-                <ResidenceUpgrade/>
-                <FactoryUpgrade/>
-                <ModuleOwnerUpgrade/>
-                <MaintenanceUpgrade/>
-                <CityInstitutionUpgrade/>
-                <IncidentInfectableUpgrade/>
-                <RecruitmentUpgrade/>
-                <AqueductUpgrade/>
-                <WarehouseUpgrade/>
-                <IrrigationUpgrade/>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000510</GUID>
+            <Name>Specialist AE-Latrines-R FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/Amenities-Pack/AE-Latrines-R.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000507</OasisId>
+          </Text>
+          <HealthUpgrade/>
+          <BuildingUpgrade>
+            <AdditionalAttributes>
+              <Health>
+                <AmountOrPercent>
+                  <Value>-0.5</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Health>
+              <Knowledge>
+                <AmountOrPercent>
+                  <Value>1.5</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Knowledge>
+            </AdditionalAttributes>
+          </BuildingUpgrade>
+          <DistributionUpgrade/>
+          <Buff>
+            <SourceCategory>Adjacency</SourceCategory>
+          </Buff>
+          <ResidenceUpgrade/>
+          <FactoryUpgrade/>
+          <ModuleOwnerUpgrade/>
+          <MaintenanceUpgrade/>
+          <CityInstitutionUpgrade/>
+          <IncidentInfectableUpgrade/>
+          <RecruitmentUpgrade/>
+          <AqueductUpgrade/>
+          <WarehouseUpgrade/>
+          <IrrigationUpgrade/>
+        </Values>
+      </Asset>
     </ModOp>
   </Group>
 
