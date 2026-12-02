@@ -5,13 +5,13 @@
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Aufmerksame Wache</Text>
-          <LineId>1600000040</LineId> <!-- <GUID>1600000040</GUID> -->
+        <Text>Aufmerksame Wache</Text>
+        <LineId>1600000040</LineId> <!-- <GUID>1600000040</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>Sorgt für etwas mehr Ordnung auf den Straßen. &#xD;(Altdolphin-Amenities-Pack)</Text>
-          <LineId>1600000041</LineId> 
+        <Text>Sorgt für etwas mehr Ordnung auf den Straßen. &#xD;(Altdolphin-Amenities-Pack)</Text>
+        <LineId>1600000041</LineId>
       </Text>
     </ModOp>
   </Group>
@@ -21,13 +21,13 @@
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Stationierte Wasserträgerin</Text>
-          <LineId>1600000052</LineId> <!-- <GUID>1600000052</GUID> -->
+        <Text>Stationierte Wasserträgerin</Text>
+        <LineId>1600000052</LineId> <!-- <GUID>1600000052</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>Schleppt im Ernstfall schneller Wasser zu den Vigiles. &#xD;(Altdolphin-Amenities-Pack)</Text>
-          <LineId>1600000053</LineId> 
+        <Text>Schleppt im Ernstfall schneller Wasser zu den Vigiles. &#xD;(Altdolphin-Amenities-Pack)</Text>
+        <LineId>1600000053</LineId>
       </Text>
     </ModOp>
   </Group>
@@ -37,13 +37,13 @@
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Zufriedener Latrinenreiniger</Text>
-          <LineId>1600000503</LineId> <!-- <GUID>1600000503</GUID> -->
+        <Text>Zufriedener Latrinenreiniger</Text>
+        <LineId>1600000503</LineId> <!-- <GUID>1600000503</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>Freut sich jedes mal beim Reinigen der Latrinen. &#xD;(Altdolphin-Amenities-Pack)</Text>
-          <LineId>1600000504</LineId> 
+        <Text>Freut sich jedes mal beim Reinigen der Latrinen. &#xD;(Altdolphin-Amenities-Pack)</Text>
+        <LineId>1600000504</LineId>
       </Text>
     </ModOp>
   </Group>
@@ -53,13 +53,13 @@
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Angehender Spion</Text>
-          <LineId>1600000507</LineId> <!-- <GUID>1600000507</GUID> -->
+        <Text>Angehender Spion</Text>
+        <LineId>1600000507</LineId> <!-- <GUID>1600000507</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>Verscheucht andere Besucher um die Latrine als toten Briefkasten zu benutzen. &#xD;(Altdolphin-Amenities-Pack)</Text>
-          <LineId>1600000508</LineId> 
+        <Text>Verscheucht andere Besucher um die Latrine als toten Briefkasten zu benutzen. &#xD;(Altdolphin-Amenities-Pack)</Text>
+        <LineId>1600000508</LineId>
       </Text>
     </ModOp>
   </Group>
@@ -69,13 +69,13 @@
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Steuereintreiber</Text>
-          <LineId>1600000511</LineId> <!-- <GUID>1600000511</GUID> -->
+        <Text>Steuereintreiber</Text>
+        <LineId>1600000511</LineId> <!-- <GUID>1600000511</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>"Jeder der hier ist wird seinen Tribut zahlen!" &#xD;(Altdolphin-Amenities-Pack)</Text>
-          <LineId>1600000512</LineId> 
+        <Text>"Jeder der hier ist wird seinen Tribut zahlen!" &#xD;(Altdolphin-Amenities-Pack)</Text>
+        <LineId>1600000512</LineId>
       </Text>
     </ModOp>
   </Group>
@@ -85,13 +85,13 @@
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Abergläublische Bewohnerin</Text>
-          <LineId>1600000515</LineId> <!-- <GUID>1600000515</GUID> -->
+        <Text>Abergläublische Bewohnerin</Text>
+        <LineId>1600000515</LineId> <!-- <GUID>1600000515</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>Wirft Münzen in den Brunnen und bittet um einen Segen. Weiß Sie denn nicht, dass Münzen kein Feuer löschen? &#xD;(Altdolphin-Amenities-Pack)</Text>
-          <LineId>1600000516</LineId> 
+        <Text>Wirft Münzen in den Brunnen und bittet um einen Segen. Weiß Sie denn nicht, dass Münzen kein Feuer löschen? &#xD;(Altdolphin-Amenities-Pack)</Text>
+        <LineId>1600000516</LineId>
       </Text>
     </ModOp>
   </Group>
@@ -101,18 +101,18 @@
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Septimus Gutterius, Curator Latrinarium</Text>
-          <LineId>1600000519</LineId> <!-- <GUID>1600000519</GUID> -->
+        <Text>Septimus Gutterius, Curator Latrinarium</Text>
+        <LineId>1600000519</LineId> <!-- <GUID>1600000519</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>Er und seine Mannschaft halten alle Latrinen auf dieser Insel in einen guten Zustand. &#xD;(Altdolphin-Amenities-Pack)</Text>
-          <LineId>1600000520</LineId> 
+        <Text>Er und seine Mannschaft halten alle Latrinen auf dieser Insel in einen guten Zustand. &#xD;(Altdolphin-Amenities-Pack)</Text>
+        <LineId>1600000520</LineId>
       </Text>
       <!-- Boosted Hint -->
       <Text>
-          <Text>Besteht auf häufige Nutzung von Seife für deren Arbeit. (150x Seife im Insellager)</Text>
-          <LineId>1600000521</LineId> 
+        <Text>Besteht auf häufige Nutzung von Seife für deren Arbeit. (150x Seife im Insellager)</Text>
+        <LineId>1600000521</LineId>
       </Text>
     </ModOp>
   </Group>
@@ -122,18 +122,18 @@
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Gaius Custos, der strenge Wächter</Text>
-          <LineId>1600000526</LineId> <!-- <GUID>1600000526</GUID> -->
+        <Text>Gaius Custos, der strenge Wächter</Text>
+        <LineId>1600000526</LineId> <!-- <GUID>1600000526</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>Stellt zusätzliche Wachen ab um die allgemeine römische Ordnung durchzusetzen. &#xD;(Altdolphin-Amenities-Pack)</Text>
-          <LineId>1600000527</LineId> 
+        <Text>Stellt zusätzliche Wachen ab um die allgemeine römische Ordnung durchzusetzen. &#xD;(Altdolphin-Amenities-Pack)</Text>
+        <LineId>1600000527</LineId>
       </Text>
       <!-- Boosted Hint -->
       <Text>
-          <Text>"Was soll ich mit Custodia ohne Waffen?" (150x Waffen im Insellager)</Text>
-          <LineId>1600000528</LineId> 
+        <Text>"Was soll ich mit Custodia ohne Waffen?" (150x Waffen im Insellager)</Text>
+        <LineId>1600000528</LineId>
       </Text>
     </ModOp>
   </Group>
@@ -143,18 +143,18 @@
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Servius Aquila, Aquilex Romanus</Text>
-          <LineId>1600000533</LineId> <!-- <GUID>1600000533</GUID> -->
+        <Text>Servius Aquila, Aquilex Romanus</Text>
+        <LineId>1600000533</LineId> <!-- <GUID>1600000533</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>Beauftragt das Graben tieferer Brunnen für den Brandfall. &#xD;(Altdolphin-Amenities-Pack)</Text>
-          <LineId>1600000534</LineId> 
+        <Text>Beauftragt das Graben tieferer Brunnen für den Brandfall. &#xD;(Altdolphin-Amenities-Pack)</Text>
+        <LineId>1600000534</LineId>
       </Text>
       <!-- Boosted Hint -->
       <Text>
-          <Text>Drängt auf eine zusätzliche Wasserversorgung für seine Brunnen. (3x Zisterne auf Insel)</Text>
-          <LineId>1600000535</LineId> 
+        <Text>Drängt auf eine zusätzliche Wasserversorgung für seine Brunnen. (3x Zisterne auf Insel)</Text>
+        <LineId>1600000535</LineId>
       </Text>
     </ModOp>
   </Group>
@@ -164,62 +164,62 @@
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Nefer-Hor, ägyptischer Spionagemeister</Text>
-          <LineId>1600000540</LineId> <!-- <GUID>1600000540</GUID> -->
+        <Text>Nefer-Hor, ägyptischer Spionagemeister</Text>
+        <LineId>1600000540</LineId> <!-- <GUID>1600000540</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>Hat bereits vor seiner Ankunft sein Spionagenetzwerk etabliert. Ist zudem äußert belehrt in der Nutzung von Beleidigungen. &#xD;(Altdolphin-Amenities-Pack)</Text>
-          <LineId>1600000541</LineId> 
+        <Text>Hat bereits vor seiner Ankunft sein Spionagenetzwerk etabliert. Ist zudem äußert belehrt in der Nutzung von Beleidigungen. &#xD;(Altdolphin-Amenities-Pack)</Text>
+        <LineId>1600000541</LineId>
       </Text>
       <!-- Boosted Hint -->
       <Text>
-          <Text>Tote Briefkästen sind ideal zur Informationsweitergabe. (12x Latrine auf Insel)</Text>
-          <LineId>1600000542</LineId> 
+        <Text>Tote Briefkästen sind ideal zur Informationsweitergabe. (12x Latrine auf Insel)</Text>
+        <LineId>1600000542</LineId>
       </Text>
     </ModOp>
   </Group>
-  
+
   <!-- Specialist AE-Watchtower-Money-L -->
   <Group>
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Manius Rufus, kaiserliche Zollwache</Text>
-          <LineId>1600000547</LineId> <!-- <GUID>1600000547</GUID> -->
+        <Text>Manius Rufus, kaiserliche Zollwache</Text>
+        <LineId>1600000547</LineId> <!-- <GUID>1600000547</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>Sein Netzwerk an Zollwachen stellt eine zusätzliche Einnahmequelle für Rom dar. Nun steht er in euren Diensten. &#xD;(Altdolphin-Amenities-Pack)</Text>
-          <LineId>1600000548</LineId> 
+        <Text>Sein Netzwerk an Zollwachen stellt eine zusätzliche Einnahmequelle für Rom dar. Nun steht er in euren Diensten. &#xD;(Altdolphin-Amenities-Pack)</Text>
+        <LineId>1600000548</LineId>
       </Text>
       <!-- Boosted Hint -->
       <Text>
-          <Text>Braucht ein ausreichend großes Netzwerk an Zollstationen um seine Quoten zu erfüllen. (12x Wachturm auf Insel)</Text>
-          <LineId>1600000549</LineId> 
+        <Text>Braucht ein ausreichend großes Netzwerk an Zollstationen um seine Quoten zu erfüllen. (12x Wachturm auf Insel)</Text>
+        <LineId>1600000549</LineId>
       </Text>
     </ModOp>
   </Group>
-  
+
   <!-- Specialist AE-Wells-Belief-L -->
   <Group>
     <ModOp Add="/TextExport/Texts">
       <!-- Title -->
       <Text>
-          <Text>Fontana Spes, hoffnungsvolle Denariispenderin</Text>
-          <LineId>1600000554</LineId> <!-- <GUID>1600000554</GUID> -->
+        <Text>Fontana Spes, hoffnungsvolle Denariispenderin</Text>
+        <LineId>1600000554</LineId> <!-- <GUID>1600000554</GUID> -->
       </Text>
       <!-- Description -->
       <Text>
-          <Text>Verbreitet den Glauben dass Spenden in Brunnen den göttliche Segen hervorbringen. Wenigstens pflegen Sie und ihre Anhänger die Brunnen zusätzlich. &#xD;(Altdolphin-Amenities-Pack)</Text>
-          <LineId>1600000555</LineId> 
+        <Text>Verbreitet den Glauben dass Spenden in Brunnen den göttliche Segen hervorbringen. Wenigstens pflegen Sie und ihre Anhänger die Brunnen zusätzlich. &#xD;(Altdolphin-Amenities-Pack)</Text>
+        <LineId>1600000555</LineId>
       </Text>
       <!-- Boosted Hint -->
       <Text>
-          <Text>Spricht ihren Anhängern von einem heiligen Ort zu. (1x Tempel auf Insel)</Text>
-          <LineId>1600000556</LineId> 
+        <Text>Spricht ihren Anhängern von einem heiligen Ort zu. (1x Tempel auf Insel)</Text>
+        <LineId>1600000556</LineId>
       </Text>
     </ModOp>
-  </Group> 
+  </Group>
 
 </ModOps>
