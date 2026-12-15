@@ -92,7 +92,7 @@
     <!-- Specialist AE-Watchtower-Happy-L -->
     <!-- Title -->
     <Text>
-      <Text>Gaius Custos, the strict Guardian</Text>
+      <Text>Gaius Custos, Strict Guardian</Text>
       <LineId>1600000526</LineId> <!-- &lt;GUID&gt;1600000526&lt;/GUID&gt; -->
     </Text>
     <!-- Description -->
@@ -160,7 +160,7 @@
     <!-- Specialist AE-Wells-Belief-L -->
     <!-- Title -->
     <Text>
-      <Text>Fontana Spes, hopeful Denari Donor</Text>
+      <Text>Fontana Spes, Hopeful Denari Donor</Text>
       <LineId>1600000554</LineId> <!-- &lt;GUID&gt;1600000554&lt;/GUID&gt; -->
     </Text>
     <!-- Description -->
