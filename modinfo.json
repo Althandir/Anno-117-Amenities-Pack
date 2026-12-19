@@ -68,18 +68,22 @@
   {
     "TradePrice_Common":
     {
+      "label": "Tradeprice for Common Specialists",
       "default": "2000"
     },
     "TradePrice_Rare":
     {
+      "label": "Tradeprice for Rare Specialists",
       "default": "12000"
     },
     "TradePrice_Epic":
     {
+      "label": "Tradeprice for Epic Specialists",
       "default": "60000"
     },
     "TradePrice_Legendary":
     {
+      "label": "Tradeprice for Legendary Specialists",
       "default": "300000"
     }
   }
